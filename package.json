@@ -1,0 +1,17 @@
+{
+"name": "js-calculator",
+  "version": "1.0.0",
+  "description": "A simple **command-line calculator** built in JavaScript that performs basic arithmetic operations and keeps a **history of calculations**. Perfect for learning JS, practicing functions, arrays, loops, and working with user input.",
+  "main": "calculator.js",
+  "type": "module",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}
